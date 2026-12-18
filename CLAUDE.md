@@ -112,6 +112,7 @@ e2e/           Playwright specs      test/  Vitest      scripts/  fetch, verify,
 
 ## Working with the owner
 
-Feature/fix work is tracked as GitHub issues → branch → PR (per global rules). Every change,
-README and docs included, goes through a PR. Anything touching the **look** goes through the
-mockup-driven design process above, always.
+Feature/fix work is tracked as GitHub issues -> branch -> PR (per global rules). Code changes
+go through a PR; pure docs and notes (`*.md`, `*.txt`, `*.rst`, `*.log`, `docs/`, `LICENSE`)
+may go straight to `main` (mixed commits use a PR). Anything touching the **look** goes through
+the mockup-driven design process above, always.
